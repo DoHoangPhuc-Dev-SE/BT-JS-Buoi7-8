@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập Mảng JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bài Tập Quản Lý Mảng</h1>
+
+        <div class="card">
+            <div class="input-group">
+                <input type="number" id="inputNum" placeholder="Nhập số n">
+                <button onclick="themSo()">Thêm số</button>
+            </div>
+            <div class="alert" id="arrDisplay">Mảng: []</div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 1: Tổng số dương</h3>
+            <button onclick="bai1()">Tính tổng</button>
+            <div class="alert" id="res1"></div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 2: Đếm số dương</h3>
+            <button onclick="bai2()">Đếm số</button>
+            <div class="alert" id="res2"></div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 3: Tìm số nhỏ nhất</h3>
+            <button onclick="bai3()">Tìm số nhỏ nhất</button>
+            <div class="alert" id="res3"></div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 4: Tìm số dương nhỏ nhất</h3>
+            <button onclick="bai4()">Tìm số dương nhỏ nhất</button>
+            <div class="alert" id="res4"></div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 5: Tìm số chẵn cuối cùng</h3>
+            <button onclick="bai5()">Tìm số chẵn</button>
+            <div class="alert" id="res5"></div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 6: Đổi chỗ 2 giá trị</h3>
+            <div class="input-group">
+                <input type="number" id="pos1" placeholder="Nhập vị trí 1">
+                <input type="number" id="pos2" placeholder="Nhập vị trí 2">
+            </div>
+            <button onclick="bai6()">Đổi chỗ</button>
+            <div class="alert" id="res6"></div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 7: Sắp xếp tăng dần</h3>
+            <button onclick="bai7()">Sắp xếp</button>
+            <div class="alert" id="res7"></div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 8: Tìm số nguyên tố đầu tiên</h3>
+            <button onclick="bai8()">Tìm số nguyên tố</button>
+            <div class="alert" id="res8"></div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 9: Đếm số nguyên</h3>
+            <div class="input-group">
+                <input type="number" step="any" id="inputFloat" placeholder="Nhập số thực">
+                <button onclick="themSoThuc()">Thêm số thực</button>
+            </div>
+            <div class="alert" id="floatArrDisplay">Mảng số thực: []</div>
+            <button onclick="bai9()">Đếm số nguyên</button>
+            <div class="alert" id="res9"></div>
+        </div>
+
+        <div class="card">
+            <h3>Bài 10: So sánh số lượng số âm và dương</h3>
+            <button onclick="bai10()">So sánh</button>
+            <div class="alert" id="res10"></div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
